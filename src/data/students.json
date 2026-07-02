@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "username": "aarav01",
+    "email": "aarav@example.com",
+    "address": {
+      "street": "MG Road",
+      "city": "Delhi"
+    },
+    "college": {
+      "name": "Delhi University"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Priya Verma",
+    "username": "priya02",
+    "email": "priya@example.com",
+    "address": {
+      "street": "FC Road",
+      "city": "Pune"
+    },
+    "college": {
+      "name": "Pune University"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Rohan Singh",
+    "username": "rohan03",
+    "email": "rohan@example.com",
+    "address": {
+      "street": "Park Street",
+      "city": "Kolkata"
+    },
+    "college": {
+      "name": "Jadavpur University"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Neha Gupta",
+    "username": "neha04",
+    "email": "neha@example.com",
+    "address": {
+      "street": "Brigade Road",
+      "city": "Bangalore"
+    },
+    "college": {
+      "name": "VTU"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Arjun Mehta",
+    "username": "arjun05",
+    "email": "arjun@example.com",
+    "address": {
+      "street": "Banjara Hills",
+      "city": "Hyderabad"
+    },
+    "college": {
+      "name": "Osmania University"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Sneha Kapoor",
+    "username": "sneha06",
+    "email": "sneha@example.com",
+    "address": {
+      "street": "Sector 17",
+      "city": "Chandigarh"
+    },
+    "college": {
+      "name": "Panjab University"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Karan Malhotra",
+    "username": "karan07",
+    "email": "karan@example.com",
+    "address": {
+      "street": "MI Road",
+      "city": "Jaipur"
+    },
+    "college": {
+      "name": "Rajasthan University"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Meera Joshi",
+    "username": "meera08",
+    "email": "meera@example.com",
+    "address": {
+      "street": "CG Road",
+      "city": "Ahmedabad"
+    },
+    "college": {
+      "name": "Gujarat University"
+    }
+  }
+]
