@@ -266,7 +266,7 @@ function App() {
 
           <p>Total Colleges</p>
 
-        </div>
+        </div> 
 
         <div className="card">
 
@@ -285,9 +285,9 @@ function App() {
               ).size
 
             }
-
+                 
           </h2>
-
+                              
           <p>Total Cities</p>
 
         </div>
